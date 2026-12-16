@@ -5,7 +5,7 @@ const VersionInfo = {
     patch: 0,
     suffix: "-rc.4",
     isNext: false,
-    buildTime: 1797358656,
+    buildTime: 1797418754,
 };
 export default VersionInfo;
 //# sourceMappingURL=VersionInfo.js.map
